@@ -8,6 +8,7 @@ updates:
     directories: ["/"]
     target-branch: "preview"
     schedule: { interval: "weekly", day: "monday", time: "06:00", timezone: "Asia/Baku" }
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     labels: ["dependencies", "area:ci"]
     commit-message: { prefix: "ci", include: "scope" }
     groups:
